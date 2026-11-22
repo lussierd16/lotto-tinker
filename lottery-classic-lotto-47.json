@@ -2472,5 +2472,19 @@
     "bonus": null,
     "jackpot_usd": 3450000,
     "powerplay": null
+  },
+  {
+    "date": "2026-11-21",
+    "numbers": [
+      2,
+      4,
+      14,
+      22,
+      39,
+      47
+    ],
+    "bonus": null,
+    "jackpot_usd": 3700000,
+    "powerplay": null
   }
 ]

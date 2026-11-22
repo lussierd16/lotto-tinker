@@ -3454,5 +3454,18 @@
     "bonus": 4,
     "jackpot_usd": 0,
     "powerplay": null
+  },
+  {
+    "date": "2026-11-21",
+    "numbers": [
+      10,
+      12,
+      18,
+      26,
+      33
+    ],
+    "bonus": 2,
+    "jackpot_usd": 0,
+    "powerplay": null
   }
 ]
